@@ -1,0 +1,17 @@
+{
+  "name": "ette-sandbox",
+  "owner": {
+    "name": "Rafal"
+  },
+  "metadata": {
+    "description": "Sandbox do nauki marketplace Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ette-base",
+      "source": "./plugins/ette-base",
+      "description": "Bazowa konfiguracja Claude Code dla projektów ette"
+    }
+  ]
+}

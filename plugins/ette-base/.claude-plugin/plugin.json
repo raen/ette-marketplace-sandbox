@@ -1,0 +1,8 @@
+{
+  "name": "ette-base",
+  "description": "Wspólna konfiguracja Claude Code dla projektów ette",
+  "version": "0.1.0",
+  "author": {
+    "name": "Rafal"
+  }
+}
