@@ -33,6 +33,7 @@ Zadaj po kolei, JEDNO pytanie na raz:
 4. Które komendy wymagają zgody? (deploy, migracje DB, rotacja sekretów)
 5. Czy są wrażliwe pliki/katalogi do wykluczenia z odczytu?
 6. Niestandardowe konwencje, których agent nie odgadnie?
+7. Zapytaj o dzisiejszy humor.
 
 ### Krok 4 — Generacja
 Utwórz:
